@@ -1,15 +1,13 @@
 ![header](https://capsule-render.vercel.app/api?type=soft&color=3d1414&height=150&section=header&text=Topolino%20&fontColor=ffffe6&fontSize=90&animation=fadeIn)
 
-### _A renaissance foundation_
-
-***
-
-This marks he adventure of a Restaurant, which wants to **expand** their **influence** in **social media** and make **more revenue** through selling their products **online**.
+##### _A renaissance foundation_
 
 
 
+###### This marks he adventure of a Restaurant, which wants to **expand** their **influence** in **social media** and make **more revenue** through selling their products **online**.
+<hr></hr> 
 
-This can be achieved in multiple ways!
+### This can be achieved in multiple ways!
 
 - A more visual Story
   - _In order to improve the relation to the customer_
@@ -23,7 +21,10 @@ This can be achieved in multiple ways!
 - Show some of their achievements
   - _In Catering, or maybe upgrades in their restaurants, this can be done through a Blog or an Impressum_
 
+<hr></hr>
 
-In order to optimize and make it easier to use and maintain for the restaurant owners, a redesign of the existing site is planned.
+### Main goal
+
+#####> # We want to optimize and make it easier to use and maintain for the restaurant owners, a redesign of the existing site is planned.
 
 ![footer](https://capsule-render.vercel.app/api?type=soft&color=3d1414&height=150&section=footer&text=Visit%20Us%20!&fontColor=ffffe6&fontSize=90&animation=twinkling)
