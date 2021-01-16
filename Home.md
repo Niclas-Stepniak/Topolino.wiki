@@ -4,7 +4,7 @@
 
 
 
-###### This marks he adventure of a Restaurant, which wants to **expand** their **influence** in **social media** and make **more revenue** through selling their products **online**.
+###### This marks the adventure of a Restaurant, which wants to **expand** their **influence** in **social media** and make **more revenue** through selling their products **online**.
 <hr></hr> 
 
 ### This can be achieved in multiple ways!
