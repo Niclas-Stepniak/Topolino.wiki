@@ -1,4 +1,4 @@
-# **Topolino**
+![header](https://capsule-render.vercel.app/api?type=soft&color=3d1414&height=150&section=header&text=Topolino%20&fontColor=ffffe6&fontSize=90&animation=fadeIn)
 
 ### _A renaissance foundation_
 
@@ -26,5 +26,4 @@ This can be achieved in multiple ways!
 
 In order to optimize and make it easier to use and maintain for the restaurant owners, a redesign of the existing site is planned.
 
-
-
+![footer](https://capsule-render.vercel.app/api?type=soft&color=3d1414&height=150&section=footer&text=Visit%20Us%20!&fontColor=ffffe6&fontSize=90&animation=twinkling)
